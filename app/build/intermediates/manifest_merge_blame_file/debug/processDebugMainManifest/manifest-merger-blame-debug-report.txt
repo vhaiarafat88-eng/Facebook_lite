@@ -1,0 +1,84 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="smart.earning.z"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:4:5-67
+11-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:5:5-79
+12-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+13-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:6:5-78
+13-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:6:22-75
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:7:5-77
+14-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:7:22-74
+15
+16    <application
+16-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:9:5-38:19
+17        android:allowBackup="true"
+17-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:10:9-35
+18        android:debuggable="true"
+19        android:extractNativeLibs="false"
+20        android:icon="@android:drawable/sym_def_app_icon"
+20-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:11:9-58
+21        android:label="Smart Earning Z"
+21-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:12:9-40
+22        android:roundIcon="@android:drawable/sym_def_app_icon"
+22-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:13:9-63
+23        android:supportsRtl="true"
+23-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:14:9-35
+24        android:theme="@android:style/Theme.DeviceDefault" >
+24-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:15:9-59
+25        <activity
+25-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:17:9-25:20
+26            android:name="smart.earning.z.MainActivity"
+26-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:18:13-41
+27            android:exported="true"
+27-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:19:13-36
+28            android:windowSoftInputMode="adjustResize" >
+28-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:20:13-55
+29            <intent-filter>
+29-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:21:13-24:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:22:17-69
+30-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:22:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:23:17-77
+32-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:23:27-74
+33            </intent-filter>
+34        </activity>
+35
+36        <service
+36-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:27:9-37:19
+37            android:name="smart.earning.z.MainActivity$AutoService"
+37-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:28:13-53
+38            android:exported="true"
+38-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:30:13-36
+39            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+39-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:29:13-79
+40            <intent-filter>
+40-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:31:13-33:29
+41                <action android:name="android.accessibilityservice.AccessibilityService" />
+41-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:32:17-92
+41-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:32:25-89
+42            </intent-filter>
+43
+44            <meta-data
+44-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:34:13-36:72
+45                android:name="android.accessibilityservice"
+45-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:35:17-60
+46                android:resource="@xml/accessibility_service_config" />
+46-->/storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/AndroidManifest.xml:36:17-69
+47        </service>
+48    </application>
+49
+50</manifest>

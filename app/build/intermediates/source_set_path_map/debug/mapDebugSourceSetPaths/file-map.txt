@@ -1,0 +1,8 @@
+smart.earning.z.app-pngs-0 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/build/generated/res/pngs/debug
+smart.earning.z.app-resValues-1 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/build/generated/res/resValues/debug
+smart.earning.z.app-updated_navigation_xml-2 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/build/generated/updated_navigation_xml/debug
+smart.earning.z.app-packageDebugResources-3 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+smart.earning.z.app-packageDebugResources-4 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+smart.earning.z.app-debug-5 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/build/intermediates/merged_res/debug/mergeDebugResources
+smart.earning.z.app-debug-6 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/debug/res
+smart.earning.z.app-main-7 /storage/emulated/0/AndroidIDEProjects/Smart_Earning_Z/app/src/main/res

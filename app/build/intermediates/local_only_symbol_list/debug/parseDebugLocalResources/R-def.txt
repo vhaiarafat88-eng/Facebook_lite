@@ -1,0 +1,34 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnAccessibility
+id btnDelAll
+id btnGetNum
+id btnOverlay
+id btnSetRange
+id btnStartOverlay
+id btnStopOverlay
+id etApiKey
+id etCustomPassword
+id etManualRange
+id gridRanges
+id listConsole
+id listSavedOtp
+id rbFemale
+id rbMale
+id rgGender
+id tabAuto
+id tabOtp
+id tabPanel
+id tvActiveRange
+id tvPanelStatus
+id viewAuto
+id viewOtp
+id viewPanel
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+xml accessibility_service_config
+xml backup_rules
+xml data_extraction_rules
